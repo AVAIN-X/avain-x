@@ -24,8 +24,9 @@ Human (maria@example.com)
     -> billing-agent-7 delegates "read invoices only" to invoice-reader
       -> invoice-reader calls pay_invoice(#1042, $48,200)
         -> enforcement point verifies chain and policy
-          -> DENIED: no payment permission; amount exceeds $5,000 per-invoice limit
-            -> signed decision record appended to audit log
+            -> DENIED: no payment permission;
+     amount exceeds $5,000 per-invoice limit
+     -> signed decision record appended to audit log
 ```
 
 **Core principle: delegation can only narrow authority, never expand it.**

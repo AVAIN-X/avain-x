@@ -26,7 +26,7 @@ Human (maria@example.com)
         -> enforcement point verifies chain and policy
             -> DENIED: no payment permission;
                amount exceeds $5,000 per-invoice limit
-     -> signed decision record appended to audit log
+              -> signed decision record appended to audit log
 ```
 
 **Core principle: delegation can only narrow authority, never expand it.**

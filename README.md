@@ -25,7 +25,7 @@ Human (maria@example.com)
       -> invoice-reader calls pay_invoice(#1042, $48,200)
         -> enforcement point verifies chain and policy
             -> DENIED: no payment permission;
-     amount exceeds $5,000 per-invoice limit
+               amount exceeds $5,000 per-invoice limit
      -> signed decision record appended to audit log
 ```
 

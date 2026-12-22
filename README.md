@@ -93,7 +93,7 @@ Offline verification cannot learn about a revocation that happened after the ver
 
 ### Audit integrity
 
-A hash chain alone does not stop whoever holds the log and signing key from rewriting or truncating it. The design will therefore need periodic anchoring of the latest log hash with an independent witness. Transparency logs such as Certificate Transparency (RFC 9162, which obsoletes RFC 6962) and Sigstore Rekor are related work. Records created after the last anchor remain exposed.
+A hash chain alone does not stop whoever holds the log and signing key from rewriting or truncating it. The planned mitigation is optional periodic anchoring of the latest log hash with an independent witness chosen by the operator (see D-005 in DECISIONS.md). Without anchoring, such changes may go undetected. Transparency logs such as Certificate Transparency (RFC 9162, which obsoletes RFC 6962) and Sigstore Rekor are related work. Records created after the last anchor remain exposed.
 
 ### Personal data in the audit log
 

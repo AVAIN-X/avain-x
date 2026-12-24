@@ -2,7 +2,7 @@
 
 **The open trust layer for autonomous AI agents: identity, authority, proof.**
 
-> **Status: design phase.** Nothing described here is implemented yet. A component's status changes only when its code, tests and verification results are in this repository. Last reviewed: 2026-12-22.
+> **Status: early design phase.** The only code so far is a small hash-chain experiment (`hashchain.py`, `verify.py`). It does not sign records and cannot detect a full rewrite of the log. A component's status changes only when its code, tests and verification results are in this repository. Last reviewed: 2026-12-24.
 
 ## The problem
 
@@ -97,7 +97,7 @@ A hash chain alone does not stop whoever holds the log and signing key from rewr
 
 ### Personal data in the audit log
 
-Audit records should be immutable, while data protection laws such as the GDPR and the Turkish KVKK may require minimizing or deleting personal data. Candidate approach: keep personal data out of the chain. Records hold pseudonymous identifiers and keyed hashes or commitments of parameters, and the plaintext lives in a separate store where it can be deleted without breaking the chain. Plain hashes of low-entropy values such as email addresses can be guessed, so keyed or salted constructions are needed. This is a design question, not legal advice.
+Audit records should be immutable, while data protection laws such as the GDPR and the CCPA may require minimizing or deleting personal data. Candidate approach: keep personal data out of the chain. Records hold pseudonymous identifiers and keyed hashes or commitments of parameters, and the plaintext lives in a separate store where it can be deleted without breaking the chain. Plain hashes of low-entropy values such as email addresses can be guessed, so keyed or salted constructions are needed. This is a design question, not legal advice.
 
 ## What works offline and what does not
 
